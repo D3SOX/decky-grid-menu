@@ -1,10 +1,11 @@
 {
   "name": "decky-grid-menu",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A configurable column layout for Decky's plugin menu.",
   "private": true,
   "type": "module",
   "license": "MIT",
+  "repository": "https://github.com/D3SOX/decky-grid-menu",
   "scripts": {
     "build": "rollup -c",
     "typecheck": "tsc --noEmit",
